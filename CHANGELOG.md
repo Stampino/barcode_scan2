@@ -1,3 +1,7 @@
+## 4.8.2
+
+- Builds on Android Gradle Plugin 9 with the new DSL (`android.newDsl=true`). The protobuf Gradle plugin 0.9.4 cast the `android` extension to the removed `BaseExtension`; 0.10.1 supports AGP 9 and still builds with `android.newDsl=false`.
+
 ## 4.8.1
 
 - Fixes Android crashes when the camera is busy or in a bad state:
